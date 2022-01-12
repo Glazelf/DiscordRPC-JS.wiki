@@ -1,5 +1,5 @@
 ## Config
-Example of an empty config file:  
+Example of an empty config file: (you do need to rename the config from `config-example.json` to `config.json`)  
 ![Empty config](https://user-images.githubusercontent.com/35176230/149165584-2cd706ec-d9b1-4433-9e06-260040a45ce8.png)  
 Example of my (filled out) config file:  
 ![Filled out config](https://user-images.githubusercontent.com/35176230/149166551-95894ef4-9062-495d-94b2-8e3c194107bf.png)  
